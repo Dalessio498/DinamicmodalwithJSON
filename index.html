@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title></title>
+</head>
+<body>
+
+    <!-- <button class="open-modal" data-modal="modal-1">
+        Open modal
+    </button>
+    <dialog id="modal-1">
+        <h1>Teste 1</h1>
+         <button class="close-modal" data-modal="modal-1">
+            X
+        </button>
+    </dialog>
+
+    <button class="open-modal" data-modal="modal-2">
+        Open modal
+    </button>
+    <dialog id="modal-2">
+        <h1>Teste 2</h1>
+        <button class="close-modal" data-modal="modal-2">
+            X
+        </button>
+    </dialog> -->
+
+    <div class="flex-cards">
+        <div class="card">
+            <h3>Sorvete de baunilha</h3>
+            <div class="botao-card">
+            <button class="btn-abrir" data-id="1">Ver detalhes</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Sorvete de Chocolate</h3>
+            <div class="botao-card">
+            <button class="btn-abrir" data-id="2">Ver detalhes</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="meuModal" class="modal" style="display: none;">
+        <div class="modal-content">
+           
+            <h2 id="modal-nome">Nome do serviço</h2>
+            <img src="" alt="Imagem do produto" id="modal-img">
+            <div class="pai-desc">
+            <p class="desc" id="modal-descricao">Descrição aqui...</p>
+            </div>
+            <p class="preco"><strong>Preço: </strong><span id="modal-preco">R$ 0,00</span></p>
+            
+            <div class="fechar-span">
+            <span class="fechar">Fechar</span>
+            </div>
+         </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

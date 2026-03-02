@@ -1,0 +1,16 @@
+[
+  { 
+    "id": 1, 
+    "nome": "Baunilha Real",
+    "preco": "R$ 10,00",
+    "desc": "Feito com Favas orgânicas de madagascar, alem de nossa incrivel cobertura de baunilha.",
+    "imagem": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?q=80&w=300"
+},
+
+  { "id": 2,
+    "nome": "Chocolate Belga",
+    "preco": "R$ 15,00",
+    "desc": "70% cacau, feito com chocolate belga importado, conta com nossa cobertura especial de nutella",
+    "imagem": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=300"
+    }
+]
